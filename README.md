@@ -11,7 +11,7 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 | [IBM Data Analyst Capstone – Cognos](https://github.com/Majeedraheem/Developer-Technology-Preferences-Analysis) | Built three Cognos dashboards and verified rankings by distinct respondent. MySQL led reported database use, while PostgreSQL led stated preferences, supporting follow-up research into training demand. |
 | [Healthcare Staffing & Sales Strategy](https://github.com/Majeedraheem/Healthcare-Staffing-Sales-Strategy-Analysis) | Analyzed Q1 2024 CMS nursing home staffing in Python. **CNAs accounted for about 55%** of the average facility-day staffing mix, giving recruiting teams a role to prioritize when researching open shifts and fill rates. |
 | [Telecom Customer Churn](https://github.com/Majeedraheem/Telco-Customer-Churn) | Found that month-to-month customers accounted for 89% of observed churn and proposed a way to test retention outreach. |
-| [Ontario Housing Market Analysis](https://github.com/Majeedraheem/Ontario-Housing-Market-Analysis) | Prepared monthly data, analyzed benchmark trends, and worked on the AWS chatbot in a team project. A chronological backtest compared the neural network with the prior-month benchmark. |
+| [Ontario Housing Market Analysis](https://github.com/Majeedraheem/Ontario-Housing-Market-Analysis) | Prepared monthly data, analyzed benchmark trends, and worked on the AWS chatbot in a team project. The prior-month benchmark had lower mean absolute error on all 161 series in the chronological backtest. |
 
 ## Additional projects by skill
 
@@ -24,6 +24,11 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 | [Joint Savings Account in Solidity](https://github.com/Majeedraheem/Joint-Savings-Smart-Contract) | Verified deposits, holder-authorized withdrawals, and balance updates on a local chain. |
 | [Traffic Violation Analysis](https://github.com/Majeedraheem/Traffic-Violation-Analysis) | Audited 9,880 enforcement records in Python. Citations made up 68.0% of records and 2016 accounted for 60.7%, limiting comparisons across years. |
 | [FIFA Player Rating Estimation](https://github.com/Majeedraheem/FIFA-Player-Rating-Estimation) | Compared ridge regression with a baseline on 5,463 held-out players. Average error fell from 5.35 to 1.80 points when estimating published game ratings. |
+| [Credit Risk Classification](https://github.com/Majeedraheem/Credit-Risk-Classification) | Compared two logistic regression training approaches and quantified how oversampling changed missed labels and false alerts. |
+| [Ontario Housing Trend Analysis](https://github.com/Majeedraheem/Ontario-Housing-Trend-Analysis) | Exploratory companion to the full Ontario case study, covering historical benchmarks, rates, regional patterns, and simulations. |
+| [Portfolio Quantitative Analysis](https://github.com/Majeedraheem/Portfolio-Quantitative-Analysis) | Compared historical daily returns, volatility, and risk-adjusted performance against the S&P/TSX 60. |
+| [OneLedger FinTech Case Study](https://github.com/Majeedraheem/FinTech-Case-Study) | Researched blockchain interoperability and the evidence needed to assess enterprise adoption and operational impact. |
+| [Tesla and GameStop Stock Analysis](https://github.com/Majeedraheem/Tesla-and-GameStop-Stock-Analysis) | Compared historical share prices and annual revenue in Python and generated three reproducible charts. |
 
 ## Contact
 
