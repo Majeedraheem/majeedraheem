@@ -17,7 +17,7 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 
 | Project | What I did |
 | --- | --- |
-| [Shopify Order Value & SQL](https://github.com/Majeedraheem/Shopify-Order-Value-and-SQL-Analysis) | Explained the gap between mean and median order value and reviewed SQL joins and aggregations. |
+| [Shopify Order Value & SQL](https://github.com/Majeedraheem/Shopify-Order-Value-and-SQL-Analysis) | Verified that **63 of 5,000 orders accounted for 90.5%** of recorded order value. Compared the $3,145.13 mean with the $284 median and wrote separate SQL queries for fulfillment questions. |
 | [LGBT Survey Analysis in R](https://github.com/Majeedraheem/LGBT-Survey-Analysis-in-R) | Compared published survey responses across groups and countries, with reproducible charts and a presentation. |
 | [Diamond Price Estimation](https://github.com/Majeedraheem/Diamond-Price-Estimation) | Compared regression models and reported holdout error in dollars. |
 | [Mercado Libre Search Interest & Forecasting](https://github.com/Majeedraheem/Mercado-Libre-Search-Interest-Forecasting) | Compared hourly search patterns, stock correlations, and Prophet against a seasonal baseline. |
