@@ -29,6 +29,10 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 | [Portfolio Quantitative Analysis](https://github.com/Majeedraheem/Portfolio-Quantitative-Analysis) | Compared historical daily returns, volatility, and risk-adjusted performance against the S&P/TSX 60. |
 | [OneLedger FinTech Case Study](https://github.com/Majeedraheem/FinTech-Case-Study) | Researched blockchain interoperability and the evidence needed to assess enterprise adoption and operational impact. |
 | [Tesla and GameStop Stock Analysis](https://github.com/Majeedraheem/Tesla-and-GameStop-Stock-Analysis) | Compared historical share prices and annual revenue in Python and generated three reproducible charts. |
+| [Financial Records & Menu Analysis](https://github.com/Majeedraheem/Financial-Records-and-Menu-Analysis) | Reconciled 86 months of financial results and calculated item margins from 74,124 sales lines. |
+| [Cryptocurrency Market Performance](https://github.com/Majeedraheem/Cryptocurrency-Market-Performance-Analysis) | Compared K-means groupings before and after PCA. Three components retained 89.5% of standardized variance. |
+| [Employee Database SQL Practice](https://github.com/Majeedraheem/Employee-Database-SQL-Practice) | MySQL practice with joins, aggregation, and documented query-review findings. |
+| [Financial Planning Prototype](https://github.com/Majeedraheem/Financial-Planning-developed-a-prototype-application-to-demo-in-credit-union-assembly.) | Built a notebook for a sample savings check and compared 5-, 10-, and 30-year Monte Carlo scenarios. |
 
 ## Contact
 
