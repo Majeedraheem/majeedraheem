@@ -27,4 +27,4 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/abdulmajeed-abdulraheem) · [Email](mailto:majeedraheem@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/abdulmajeed-abdulraheem)
