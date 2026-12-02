@@ -6,9 +6,9 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 
 | Project | What I did |
 | --- | --- |
-| [E-commerce Delivery & Customer Experience](https://github.com/Majeedraheem/Ecommerce-Delivery-Customer-Experience-Analysis) | Analyzed 99,441 Olist orders and used late-order counts alongside late rates to identify where to investigate delivery delays. |
-| [Tableau Sales & Profitability](https://github.com/Majeedraheem/Sales-Profitability-Analysis) | Investigated why Tables ranked fourth in sales while posting the largest loss among the subcategories shown. |
-| [Healthcare Staffing & Sales Strategy](https://github.com/Majeedraheem/Healthcare-Staffing-Sales-Strategy-Analysis) | Used CMS staffing records to compare role mix and weekday patterns and frame recruiting and sales questions. |
+| [Olist E-commerce Analytics](https://github.com/Majeedraheem/Ecommerce-Delivery-Customer-Experience-Analysis) | Built six analyses across 99,441 orders, covering marketplace trends, segmentation, basket analysis, historical customer value, fulfillment, and forecasting. **97%** of customers with delivered, paid orders bought once, supporting a second-purchase campaign test. |
+| [Tableau Sales & Profitability](https://github.com/Majeedraheem/Sales-Profitability-Analysis) | Built five Tableau views and found that Tables ranked fourth in sales but lost about **$17,800**. The regional view points to the East as the first place to investigate product margins and discounts. |
+| [Healthcare Staffing & Sales Strategy](https://github.com/Majeedraheem/Healthcare-Staffing-Sales-Strategy-Analysis) | Analyzed Q1 2024 CMS nursing home staffing in Python. **CNAs accounted for about 55%** of the average facility-day staffing mix, giving recruiting teams a role to prioritize when researching open shifts and fill rates. |
 | [Telecom Customer Churn](https://github.com/Majeedraheem/Telco-Customer-Churn) | Found that month-to-month customers accounted for 89% of observed churn and proposed a way to test retention outreach. |
 | [Ontario Housing Market Analysis](https://github.com/Majeedraheem/Ontario-Housing-Market-Analysis) | Prepared monthly data, analyzed benchmark trends, and worked on the AWS chatbot in a team project. A chronological backtest compared the neural network with the prior-month benchmark. |
 
