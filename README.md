@@ -18,7 +18,7 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 | --- | --- |
 | [Shopify Order Value & SQL](https://github.com/Majeedraheem/Shopify-Order-Value-and-SQL-Analysis) | Explained the gap between mean and median order value and reviewed SQL joins and aggregations. |
 | [LGBT Survey Analysis in R](https://github.com/Majeedraheem/LGBT-Survey-Analysis-in-R) | Compared published survey responses across groups and countries, with reproducible charts and a presentation. |
-| [Developer Technology Preferences in Cognos](https://github.com/Majeedraheem/Developer-Technology-Preferences-Analysis) | Compared reported technology use with preferences and verified rankings using distinct respondents. |
+| [Developer Technology Preferences in Cognos](https://github.com/Majeedraheem/Developer-Technology-Preferences-Analysis) | Built three Cognos dashboards and verified rankings by distinct respondent. MySQL led reported database use, while PostgreSQL led stated preferences, supporting follow-up research into training demand. |
 | [Diamond Price Estimation](https://github.com/Majeedraheem/Diamond-Price-Estimation) | Compared regression models and reported holdout error in dollars. |
 | [Mercado Libre Search Interest & Forecasting](https://github.com/Majeedraheem/Mercado-Libre-Search-Interest-Forecasting) | Compared hourly search patterns, stock correlations, and Prophet against a seasonal baseline. |
 | [Joint Savings Account in Solidity](https://github.com/Majeedraheem/Joint-Savings-Smart-Contract) | Verified deposits, holder-authorized withdrawals, and balance updates on a local chain. |
