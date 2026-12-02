@@ -23,6 +23,7 @@ I’m a data analyst and business consultant based in Calgary, Alberta. I use SQ
 | [Mercado Libre Search Interest & Forecasting](https://github.com/Majeedraheem/Mercado-Libre-Search-Interest-Forecasting) | Compared hourly search patterns, stock correlations, and Prophet against a seasonal baseline. |
 | [Joint Savings Account in Solidity](https://github.com/Majeedraheem/Joint-Savings-Smart-Contract) | Verified deposits, holder-authorized withdrawals, and balance updates on a local chain. |
 | [Traffic Violation Analysis](https://github.com/Majeedraheem/Traffic-Violation-Analysis) | Audited 9,880 enforcement records in Python. Citations made up 68.0% of records and 2016 accounted for 60.7%, limiting comparisons across years. |
+| [FIFA Player Rating Estimation](https://github.com/Majeedraheem/FIFA-Player-Rating-Estimation) | Compared ridge regression with a baseline on 5,463 held-out players. Average error fell from 5.35 to 1.80 points when estimating published game ratings. |
 
 ## Contact
 
